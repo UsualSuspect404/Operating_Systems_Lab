@@ -25,7 +25,7 @@ Xv6's file system caps file size at around 268 KB. We raised that to roughly 64 
 
 ---
 
-## How to navigate this repo
+## How to navigate this repository 
 
 Each folder has its own `Readme.md` that explains the implementation in detail. For the more involved modules, there is also a PDF lab report with analysis and results. Start there if you want to understand how something was built.
 
